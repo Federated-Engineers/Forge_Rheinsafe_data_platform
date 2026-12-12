@@ -1,4 +1,4 @@
-resource "snowflake_storage_integration" "rheinsafe_s3" {
+resource "snowflake_storage_integration_aws" "rheinsafe_s3" {
   name    = "RHEINSAFE_S3_INTEGRATION"
   enabled = true
 
