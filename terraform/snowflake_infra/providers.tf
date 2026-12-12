@@ -20,4 +20,8 @@ provider "snowflake" {
   account  = data.aws_ssm_parameter.snowflake_account.value
   user     = data.aws_ssm_parameter.snowflake_username.value
   password = data.aws_ssm_parameter.snowflake_password.value
+
+  experimental_features_enabled = [
+    "PROVIDER_CONFIGURATION_ACCOUNT_FALLBACK"
+  ]
 }
